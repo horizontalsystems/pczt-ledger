@@ -1129,6 +1129,8 @@ const fn device_knows_branch(branch: BranchId, bounds: &DeviceBounds) -> bool {
         | BranchId::Nu6_2
         | BranchId::Nu6_3 => true,
         BranchId::Nu7 => bounds.nu7_branch,
+        // No app version signs for NU8 yet: the plan is refused before the first APDU.
+        BranchId::Nu8 => false,
     }
 }
 
